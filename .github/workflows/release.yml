@@ -43,7 +43,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Cache Godot export templates
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.local/share/godot/export_templates
           key: godot-templates-${{ env.GODOT_VERSION }}-${{ env.GODOT_RELEASE }}
